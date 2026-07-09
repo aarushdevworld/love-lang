@@ -1,0 +1,17 @@
+package main
+
+fn main(){
+
+    let name = dear("Name: ")
+
+    let age = 18
+
+    love("Hello " + name)
+
+    if(age >= 18){
+
+        love("Adult")
+
+    }
+
+}
